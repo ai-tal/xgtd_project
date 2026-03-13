@@ -1,0 +1,12 @@
+! Touchstone file version 1.1
+! Written by XGtd 3.1.2.0 (64-bit)
+! S-parameters matrix from
+! project: EM.xgtd
+! 
+! Frequencies are in MHz.
+! S magnitudes are in dB.
+! S phase angles are in degrees.
+! Reference resistance is 50 ohms.
+! Data at one frequency has the following format:
+! 
+# MHz S DB R 50

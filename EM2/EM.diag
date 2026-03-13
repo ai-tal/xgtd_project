@@ -1,0 +1,1023 @@
+ This file contains diagnostic information on the items listed below.
+ Search for each keyword to go to the relevant sections of the file.
+ Some categories may appear in more than one place in the file.
+
+
+ 1. Version
+ 2. Warning
+ 3. Error
+ 4. Files
+ 5. Receiver Sets
+ 6. Transmitter Sets
+ 7. Antennas
+ 8. Waveforms
+ 9. Materials
+ 10. Geometry
+ 11. Propagation Model
+ 12. Calculation Progress
+ 13. Study Areas
+ 14. Allocation
+ 15. Timings
+ 16. Output Filter
+ 17. Far Zone Parameters
+
+
+ ==================== VERSION ====================
+
+ calcgtd version 3.1.2.0                         
+
+ ===================== FILES =====================
+
+  setup path =  E:\Data\IAC10\(ERM_25)\EM2\
+  project path =  E:\Data\IAC10\(ERM_25)\EM2\EM
+  project name =  EM
+  project file =  E:\Data\IAC10\(ERM_25)\EM2\EM.xgtd
+  diag path =  diag\
+  diag+project path =  E:\Data\IAC10\(ERM_25)\EM2\diag\EM
+  param rank suffix =   
+  param rank chars =   
+
+ ================== ALLOCATION ==================
+
+   Allocating Study Area Data
+   Allocation Successful (23)
+
+ ================== ALLOCATION ==================
+
+   Allocating Waveform Data
+   Allocation Successful (21)
+
+ ================== ALLOCATION ==================
+
+   Allocating Filter Data
+   Allocation Successful (19)
+
+ ================== ALLOCATION ==================
+
+   Allocating Feature Data
+   Allocation Successful (12)
+
+ ================== ALLOCATION ==================
+
+   Allocating Far Zone Data
+   Allocation Successful (20)
+
+ ================== ALLOCATION ==================
+
+   Allocating Antenna Data
+   Allocation Successful (10)
+
+ ============== FAR ZONE PARAMETERS ==============
+
+ Far Zone:            1  of            1
+ FZ_TYPE = gain
+ FZ_NAME = Antenna Pattern
+ FZ_OUTPUT = gain
+ FZ_STATUS =     0
+ FZ_VARY =     1
+ FZ_3D =     1
+ FZ_ThetaStart =   0.0000000E+00
+ FZ_ThetaStop =    180.0000    
+ FZ_ThetaInc =    1.000000    
+ FZ_PhiStart =   0.0000000E+00
+ FZ_PhiStop =    360.0000    
+ FZ_PhiInc =    1.000000    
+ FZ_RX_TYPE =            7
+ FZ_PLANEWAVE =            0
+ 
+
+ ===================== FILES =====================
+
+  Make directory
+  E:\Data\IAC10\(ERM_25)\EM2\coupling_s1tx-s2rx
+
+  The directory
+  E:\Data\IAC10\(ERM_25)\EM2\coupling_s1tx-s2rx
+  has been created
+
+ ================== ALLOCATION ==================
+
+   Allocating Receiver Set Data
+   Allocation Successful (13)
+
+ ================== ALLOCATION ==================
+
+   Allocating Transmitter Data
+   Allocation Successful (14)
+
+ ================== STUDY AREAS ==================
+
+ Study Area:  10
+ Maximum Width (m):      9.71
+
+ ================== ALLOCATION ==================
+
+   Allocating Transmitter Properties Data
+   Allocation Successful (7)
+
+ ================== ALLOCATION ==================
+
+   Allocating Receiver Properties Data
+   Allocation Successful (5)
+
+ ================== ALLOCATION ==================
+
+   Allocating Transmitter-Receiver Pair Data
+   Allocation Successful (8)
+
+================ TRANSMITTER SETS =================
+
+Transmitter Set Number:     1
+Type: Points                 
+Name: s1_uan
+Status: inactive  
+Number of Points:       1
+First Active:       1
+Last Active:       1
+Spacing (m):    10.0000
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: uan
+Antenna Rotation Parameters (Deg.):
+    About X :   90.000
+    About Y :    0.000
+    About Z :    0.000
+Surface Mounted : No 
+Waveform: s-band
+Velocity (m/s):     0.0000
+
+Transmitter Set Number:     2
+Type: Points                 
+Name: s2_uan
+Status: inactive  
+Number of Points:       1
+First Active:       2
+Last Active:       2
+Spacing (m):    10.0000
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: uan
+Antenna Rotation Parameters (Deg.):
+    About X :   90.000
+    About Y :    0.000
+    About Z :    0.000
+Surface Mounted : No 
+Waveform: s-band
+Velocity (m/s):     0.0000
+
+Transmitter Set Number:     3
+Type: Points                 
+Name: s1_uan_flipped
+Status: inactive  
+Number of Points:       1
+First Active:       3
+Last Active:       3
+Spacing (m):    10.0000
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: uan
+Antenna Rotation Parameters (Deg.):
+    About X :   90.000
+    About Y :  180.000
+    About Z :    0.000
+Surface Mounted : No 
+Waveform: s-band
+Velocity (m/s):     0.0000
+
+Transmitter Set Number:     4
+Type: Points                 
+Name: s2_uan_flipped
+Status: inactive  
+Number of Points:       1
+First Active:       4
+Last Active:       4
+Spacing (m):    10.0000
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: uan
+Antenna Rotation Parameters (Deg.):
+    About X :   90.000
+    About Y :  180.000
+    About Z :    0.000
+Surface Mounted : No 
+Waveform: s-band
+Velocity (m/s):     0.0000
+
+Transmitter Set Number:     5
+Type: Points                 
+Name: s1_dir
+Status: active    
+Number of Points:       1
+First Active:       5
+Last Active:       5
+Spacing (m):    10.0000
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: directional_rcp
+Antenna Rotation Parameters (Deg.):
+    About X :    0.000
+    About Y :    0.000
+    About Z :  -90.000
+Surface Mounted : No 
+Waveform: s-band
+Velocity (m/s):     0.0000
+
+Transmitter Set Number:     6
+Type: Points                 
+Name: s2_dir
+Status: inactive  
+Number of Points:       1
+First Active:       6
+Last Active:       6
+Spacing (m):    10.0000
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: directional_rcp
+Antenna Rotation Parameters (Deg.):
+    About X :    0.000
+    About Y :    0.000
+    About Z :  -90.000
+Surface Mounted : No 
+Waveform: s-band
+Velocity (m/s):     0.0000
+
+Transmitter Set Number:     7
+Type: Points                 
+Name: s1_dir_flipped
+Status: inactive  
+Number of Points:       1
+First Active:       7
+Last Active:       7
+Spacing (m):    10.0000
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: directional_rcp
+Antenna Rotation Parameters (Deg.):
+    About X :  180.000
+    About Y :    0.000
+    About Z :  -90.000
+Surface Mounted : No 
+Waveform: s-band
+Velocity (m/s):     0.0000
+
+Transmitter Set Number:     8
+Type: Points                 
+Name: s2_dir_flipped
+Status: inactive  
+Number of Points:       1
+First Active:       8
+Last Active:       8
+Spacing (m):    10.0000
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: directional_rcp
+Antenna Rotation Parameters (Deg.):
+    About X :  180.000
+    About Y :    0.000
+    About Z :  -90.000
+Surface Mounted : No 
+Waveform: s-band
+Velocity (m/s):     0.0000
+
+Transmitter Set Number:     9
+Type: Points                 
+Name: s3_dir
+Status: inactive  
+Number of Points:       1
+First Active:       9
+Last Active:       9
+Spacing (m):    10.0000
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: directional_rcp
+Antenna Rotation Parameters (Deg.):
+    About X :    0.000
+    About Y :    0.000
+    About Z :  -90.000
+Surface Mounted : No 
+Waveform: s-band
+Velocity (m/s):     0.0000
+
+================ RECEIVER SETS =================
+
+Receiver Set Number:     1
+Type: Points                 
+Name: s2_rx
+Status: active    
+Number of Points:       1
+Spacing (m):    10.0000
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: uan
+Antenna Rotation Parameters (Deg.):
+    About X :    0.000
+    About Y :    0.000
+    About Z :    0.000
+Surface Mounted : No 
+Waveform: s-band
+Auto Set Collection Radius: Yes
+Use Bounding Box: No 
+Velocity (m/s):     0.0000
+Generate P2P Output: Yes
+
+Receiver Set Number:     2
+Type: Vertical Arc           
+Name: PHI = 000
+Status: inactive  
+Number of Points:     181
+Spacing (m):     0.0175
+Local Origin : X =      0.000, Y =      0.000
+Fit to Terrain: No 
+Rotation (Deg.):    0.000
+Antenna: uan
+Antenna Rotation Parameters (Deg.):
+    About X :    0.000
+    About Y :    0.000
+    About Z :    0.000
+Surface Mounted : No 
+Waveform: s-band
+Auto Set Collection Radius: Yes
+Use Bounding Box: Yes
+Auto Set Bounding Box Size: Yes
+Bounding Box Size:     0.7069
+Start Angle:     0.0750
+Stop Angle:   180.0750
+Direction: clockwise              
+Radius (m):     1.0000
+Velocity (m/s):     0.0000
+Generate P2P Output: No 
+
+ ================== ANTENNAS ====================
+ 
+ Antenna Number =           1
+ Status = In use    
+ Name = uan                                                                     
+ Type = User defined                                                            
+ Polarization = Undefined 
+ Waveform = s-band                                                                  
+ Frequency (MHz): N/A
+ Gain (dBi) =    2.560
+ Autogain Setting: Off
+ Loss (dB) =    0.000
+ VSWR =    1.00
+ Receiver Threshold (dBm) =   -250.0000    
+ 
+ Antenna Number =           3
+ Status = In use    
+ Name = directional_rcp                                                         
+ Type = Directional                                                             
+ Polarization = Vertical  
+ Waveform = s-band                                                                  
+ Frequency (MHz): N/A
+ Gain (dBi) =    5.470
+ Autogain Setting: Off
+ E-plane Beamwidths =    90.00000      ,   180.0000    
+ H-plane Beamwidths =    90.00000      ,   180.0000    
+ Loss (dB) =    0.000
+ VSWR =    1.00
+ Receiver Threshold (dBm) =   -250.0000    
+
+ ================== WAVEFORMS ====================
+ 
+ Waveform Number:            1
+ Status: In use        
+ Name: s-band
+ Wave Type: Non-Dispersive
+ Pulse Shape = Sinusoid                                
+ Pulse Width (s) =   1.0000000E-06
+ Carrier Frequency (MHz) =    2203.200    
+ Bandwidth (MHz) =    1.000000    
+ Frequency_max (MHz) =    2203.700    
+ Frequency_min (MHz) =    2202.700    
+ Frequency_inc (MHz) =    5.000000    
+ Energy in Bandwidth =   0.0000 %
+ Energy Between Truncation Points =   0.0000 %
+ File Name:  none
+
+ Tx Waveform:   1
+ Status: In use        
+     Rx Waveform :  1,   Receiver Filter Loss (dB) =    0.00
+
+ ================= DEALLOCATION =================
+
+   Deallocating Incident Diffracted Path Data
+   Deallocation Successful (3)
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Geometry Relational Data
+   Deallocation Successful (25)
+
+ ================= DEALLOCATION =================
+
+   Deallocating Incident Diffracted Path Data
+   Deallocation Successful (3)
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Geometry Relational Data
+   Deallocation Successful (25)
+
+ ================= DEALLOCATION =================
+
+   Deallocating Incident Diffracted Path Data
+   Deallocation Successful (3)
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Geometry Relational Data
+   Deallocation Successful (25)
+
+ ================= DEALLOCATION =================
+
+   Deallocating Incident Diffracted Path Data
+   Deallocation Successful (3)
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Geometry Relational Data
+   Deallocation Successful (25)
+
+ ================= DEALLOCATION =================
+
+   Deallocating Incident Diffracted Path Data
+   Deallocation Successful (3)
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Geometry Relational Data
+   Deallocation Successful (25)
+
+ ================= DEALLOCATION =================
+
+   Deallocating Incident Diffracted Path Data
+   Deallocation Successful (3)
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Geometry Relational Data
+   Deallocation Successful (25)
+
+ ================= DEALLOCATION =================
+
+   Deallocating Incident Diffracted Path Data
+   Deallocation Successful (3)
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Geometry Relational Data
+   Deallocation Successful (25)
+
+ ================= DEALLOCATION =================
+
+   Deallocating Incident Diffracted Path Data
+   Deallocation Successful (3)
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Geometry Relational Data
+   Deallocation Successful (25)
+
+ ================= DEALLOCATION =================
+
+   Deallocating Incident Diffracted Path Data
+   Deallocation Successful (3)
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Geometry Relational Data
+   Deallocation Successful (25)
+
+ ================= RECEIVER SETS =================
+
+
+Receiver Set Number:     1
+Type: Points                 
+Name: s2_rx
+Status: active    
+Number of Points:       1
+Auto Set Collection Radius: Yes
+Collection Radius:     0.0424
+Use Bounding Box: No 
+
+ ================== ALLOCATION ==================
+
+   Allocating 3D Geometry Data
+   Allocation Successful (11)
+
+ ================== 3D GEOMETRY ==================
+
+ NStrctGroup3D=           2
+ NSTRCT3D=           2
+ NSUB3D=           2
+ NFACE3D=        9558
+ MAX_VERTICES=          14
+ MAX_FACES_ON_SUB=        9552
+ MAX_SUBS=           1
+ MAX_SUPER=           1
+ MAX_STRUCTURE=           1
+ NumPartition=          75
+ Number of outer boundary faces=           6
+
+ ================== ALLOCATION ==================
+
+   Allocating Material Data
+
+ ================= DEALLOCATION =================
+
+   Deallocating Materials Data
+   Deallocation Successful (15)
+   Allocation Successful (15)
+
+ ================== MATERIALS ====================
+
+Material Number:   1
+Name: metal
+Type: PEC
+Associated with feature: 0     
+Roughness (m) =   0.000
+Total Thickness (m) =    0.000
+
+ ================== ALLOCATION ==================
+
+   Allocation Successful (25)
+
+   Constructing 3-D Edges
+       10 Percent Completed    0h  0m  1s
+       20 Percent Completed    0h  0m  7s
+       30 Percent Completed    0h  0m 11s
+       40 Percent Completed    0h  0m 16s
+       50 Percent Completed    0h  0m 18s
+       60 Percent Completed    0h  0m 22s
+       70 Percent Completed    0h  0m 27s
+       80 Percent Completed    0h  0m 32s
+       90 Percent Completed    0h  0m 38s
+      100 Percent Completed    0h  0m 43s
+
+ ================== 3D GEOMETRY ==================
+
+  Number of Edges =  14454
+
+ ================== ALLOCATION ==================
+
+   Allocating Edge Data NUMEDGES=       14454
+   Allocation Successful (18)
+
+  Analyzing project geometry and settings
+
+
+  Cannot use accelerated RCS ray tracing:
+
+
+    Project contains active near zone receiver sets.
+
+ WidthX,Y,Z (m) =    4.400000       6.433408       4.220000    
+ Geometrical tolerance factor (m) =   8.8632469E-06
+
+ ================= RECEIVER SETS =================
+
+ First Active Rx=            1
+ Last Active Rx=            1
+ First Active Rx Set=            1
+ Last Active Rx Set=            1
+
+ =============== TRANSMITTER SETS ===============
+
+ First Active Tx=            5
+ Last Active Tx=            5
+ First Active Tx Set=            5
+ Last Active Tx Set=            5
+ Number of Active Point Sources =           1
+ Number of Active Plane Waves =           0
+
+ ================== STUDY AREAS ==================
+
+ Study Area:  10
+ Zmin=     -2.42
+ Zmax=      2.30
+
+ ============== FAR ZONE PARAMETERS ===============
+
+ Far Zone Sphere Radius =     4618.67
+ Far Zone Gain Sphere Center (x,y,z) =  0.12970001E+01  -0.78070002E+01   0.27599999E+00
+ Far Zone Gain Output Phase Reference Point (x,y,z) =  0.12970001E+01  -0.78070002E+01   0.27599999E+00
+
+ Far Zone RCS Sphere Center (x,y,z) =  0.00000000E+00  -0.50387001E+01  -0.62034000E-01
+ Far Zone RCS Ouput Phase Reference Point (x,y,z) =  0.00000000E+00  -0.50387001E+01  -0.62034000E-01
+ Collection Radius =    20.1527535609447     
+ Bounding Box Size =    1450.99827800958     
+ Number of Antenna Gain Requests =            1
+ Number of Active Antenna Gain Requests =            0
+ Number of RCS Requests =            0
+ Number of Active RCS Requests =            0
+
+ ================== ALLOCATION ==================
+
+   Allocating E-Field Data
+   Allocation Successful (9)
+
+ ================== ALLOCATION ==================
+
+   Allocating E-Field Data
+
+ ================= DEALLOCATION =================
+
+   Deallocating Efield Data
+   Deallocation Successful (9)
+   Allocation Successful (9)
+
+ =============== PROPAGATION MODEL ===============
+
+     Study area number:           10
+     Short description: coupling_s1tx-s2rx
+     Propagation model: full3d              
+     Point source ray spacing (deg.):   0.250
+     Plane wave ray spacing (m):   0.100
+     Plane wave phase reference:       0.000     -5.039     -0.062
+     Number of rays:         1440
+     Maximum reflections:            6
+     Maximum transmissions:            0
+     Maximum wedge diffractions:  1
+     Maximum surface diffractions:  1
+     Maximum reflections before first diffraction:  3
+     Maximum reflections between diffractions:  0
+     Maximum reflections after last diffraction:  3
+     Maximum transmissions before first diffraction:  0
+     Maximum transmissions between diffractions:  0
+     Maximum transmissions after last diffraction:  0
+     Ray tracing method: SBR                 
+     Ray tracing acceleration: octree
+ Sum Rays with Phase: All                 
+ Use creeping waves: Yes
+Minimum Wedge Angle =  179.75
+Maximum Wedge Angle =  198.01
+ Maximum Excess Path Loss =   -250.0000    
+ Maximum number of interactions on ray path:            7
+ MaxPath =          300
+ MaxDPath =          130
+ MaxDPoint =           40
+ MaxRec =           19
+ MaxPathRec =           35
+ MaxPathRecLength=       78643
+ MaxIncDiffPaths =       289080
+ MaxStoredPaths =          250
+ MaxCPath =        10500
+ MaxLoop3D=           0
+ Use Face Ordering:  F
+     Available Memory (MB) = 41429.62
+     Maximum Memory Used (MB) =  1113.77
+     MaxPathMemory (MB) = 20633.59
+     ActualPathMemory (MB) =     0.04
+     MaxDiffPathMemory (MB) =   700.00
+     ActualDiffPathMemory (MB) =  1012.36
+     Actual3dPathMemory (MB) =     3.44
+     Actual3dGeoMemory (MB) =    97.93
+ 
+
+ ================== ALLOCATION ==================
+
+   Allocating Incident Diffracted Path Data
+   Allocation Successful (3)
+
+ ================== ALLOCATION ==================
+
+   Allocating Partial Paths Data
+   Allocation Successful (4)
+
+ ================== ALLOCATION ==================
+
+   Allocating Ray Tracing Data
+   Allocation Successful (6)
+   File Type: 3dpath
+   Record Length =        38004
+   File Type: efield
+   Record Length =        14504
+
+ =============== PROPAGATION MODEL ===============
+
+
+  Setup for ray tracing
+
+ ================== ALLOCATION ==================
+
+   Allocating 3D Bounding Box Data
+   Allocation Successful (24)
+
+ ================= RECEIVER SETS =================
+
+   Nbox3D =            0
+
+ ===================== FILES =====================
+
+   File Type: path
+   Record Length =        46800
+   MaxPath3DRecords =       458864
+   File Type: dpath
+   Record Length =         2420
+   File Type: efield
+   Record Length =        14504
+
+ =============== PROPAGATION MODEL ===============
+
+   Number of Independent Interaction Sequences:      1
+ Theta min,max =   0.0000000E+00   180.0000    
+ Phi min,max=  0.0000000E+00   360.0000    
+
+ ============= CALCULATION PROGRESS =============
+
+
+  Searching for paths
+
+ ================== ALLOCATION ==================
+
+   Allocating SBR Data
+   Allocation Successful (1)
+   File Type: dpath
+   Record Length =         2420
+   dpath File, Transmitter Set/Point: 005/0001
+
+ ================= DEALLOCATION =================
+
+   Deallocating SBR Data
+   Deallocation Successful (1)
+
+ ============= CALCULATION PROGRESS =============
+
+ Theta min,max =   0.0000000E+00   180.0000    
+ Phi min,max=  0.0000000E+00   360.0000    
+       10 Percent Completed    0h  0m  2s
+       20 Percent Completed    0h  0m  4s
+       30 Percent Completed    0h  0m  8s
+       40 Percent Completed    0h  0m 10s
+       50 Percent Completed    0h  0m 12s
+       60 Percent Completed    0h  0m 13s
+       70 Percent Completed    0h  0m 15s
+       80 Percent Completed    0h  0m 17s
+       90 Percent Completed    0h  0m 18s
+      100 Percent Completed    0h  0m 19s
+ Theta min,max =   0.0000000E+00   180.0000    
+ Phi min,max=  0.0000000E+00   360.0000    
+
+    Searching for paths with 0 diffractions
+ Theta min,max =   0.0000000E+00   180.0000    
+ Phi min,max=  0.0000000E+00   360.0000    
+
+ ================== ALLOCATION ==================
+
+   Allocating SBR Data
+
+ ================= DEALLOCATION =================
+
+   Deallocating SBR Data
+   Deallocation Successful (1)
+   Allocation Successful (1)
+
+ ================== ALLOCATION ==================
+
+   Allocating Ray Tracing Data
+
+ ================= DEALLOCATION =================
+
+   Deallocating Ray Tracing Data
+   Deallocation Successful (6)
+   Allocation Successful (6)
+
+ ================== ALLOCATION ==================
+
+   Allocating 3D Bounding Box Data
+   Deallocating 3D Bounding Box Data
+   Deallocation Successful (26)
+   Allocation Successful (26)
+      10 Percent Completed    0h  0m  0s
+      20 Percent Completed    0h  0m  0s
+      30 Percent Completed    0h  0m  1s
+      40 Percent Completed    0h  0m  2s
+      50 Percent Completed    0h  0m  3s
+      60 Percent Completed    0h  0m  4s
+      70 Percent Completed    0h  0m  5s
+      80 Percent Completed    0h  0m  6s
+      90 Percent Completed    0h  0m  7s
+     100 Percent Completed    0h  0m  9s
+
+    Searching for paths with 1 diffraction
+
+ ================== ALLOCATION ==================
+
+   Allocating SBR Data
+
+ ================= DEALLOCATION =================
+
+   Deallocating SBR Data
+   Deallocation Successful (1)
+   Allocation Successful (1)
+
+ ================== ALLOCATION ==================
+
+   Allocating Ray Tracing Data
+
+ ================= DEALLOCATION =================
+
+   Deallocating Ray Tracing Data
+   Deallocation Successful (6)
+   Allocation Successful (6)
+
+ ================== ALLOCATION ==================
+
+   Allocating 3D Bounding Box Data
+   Deallocating 3D Bounding Box Data
+   Deallocation Successful (26)
+   Allocation Successful (26)
+      10 Percent Completed    0h  0m 13s
+      20 Percent Completed    0h  0m 19s
+      30 Percent Completed    0h  0m 27s
+      40 Percent Completed    0h  0m 43s
+      50 Percent Completed    0h  0m 59s
+      60 Percent Completed    0h  1m 16s
+      70 Percent Completed    0h  1m 33s
+      80 Percent Completed    0h  1m 50s
+      90 Percent Completed    0h  2m  7s
+     100 Percent Completed    0h  2m 24s
+
+ =============== PROPAGATION MODEL ===============
+
+  Number of diffraction points
+  Search Method: 1
+       1, Diffraction Points:        12296             0
+    Total Diffraction Points:        12296
+
+  Search Method: 2
+       1, Diffraction Points:            0             0
+    Total Diffraction Points:            0
+
+  Search Method: 3
+       1, Diffraction Points:            0             0
+    Total Diffraction Points:            0
+
+  Search Method: 4
+       1, Diffraction Points:            0             0
+    Total Diffraction Points:            0
+
+  Search Method: 5
+       1, Diffraction Points:            0             0
+    Total Diffraction Points:            0
+
+
+  Number of incident diffracted paths =          386
+
+ ============= CALCULATION PROGRESS =============
+
+
+  Constructing 3D paths and evaluating E-fields                           
+    Transmitter set: s1_dir
+
+ ================== ALLOCATION ==================
+
+   Allocating 3D Path Data
+   Allocation Successful (22)
+
+ ===================== FILES =====================
+
+   File Type: 3dpath
+   Record Length =        38004
+   File Type: efield
+   Record Length =        14504
+   3dpath File, Transmitter Set/Point: 005/0001
+   File Type: 3dpath
+   Record Length =        38004
+   efield File, Transmitter Set/Point: 005/0001
+   File Type: efield
+   Record Length =        14504
+
+ ============= CALCULATION PROGRESS =============
+
+     100 Percent Completed    0h  0m  0s
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Path Data
+   Deallocation Successful (22)
+   File Type: ipath
+   Record Length =        10404
+   ipath File, Transmitter Set/Point: 005/0001
+
+ ===================== FILES =====================
+
+  Final path.dat file size and status for transmitter point   1 on set   5
+
+  Combined File Status: 1
+  Set Number:   1, File Status: 1 Size:    0.1 MB
+  Set Number:   2, File Status: 0 Size:    0.0 MB
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Geometry Relational Data
+   Deallocation Successful (25)
+
+ ================== ALLOCATION ==================
+
+   Allocating 3D Path Data
+   Allocation Successful (22)
+
+ ============= CALCULATION PROGRESS =============
+
+   Start combining fields and writing output
+
+ ================== ALLOCATION ==================
+
+   Allocating E-Field Data
+
+ ================= DEALLOCATION =================
+
+   Deallocating Efield Data
+   Deallocation Successful (9)
+   Allocation Successful (9)
+
+ ============= CALCULATION PROGRESS =============
+
+   Writing point-to-many output
+
+ ================== ALLOCATION ==================
+
+   Allocating 3D Path Data
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Path Data
+   Deallocation Successful (22)
+   Allocation Successful (22)
+
+ ================== ALLOCATION ==================
+
+   Allocating E-Field Data
+
+ ================= DEALLOCATION =================
+
+   Deallocating Efield Data
+   Deallocation Successful (9)
+   Allocation Successful (9)
+
+ ===================== FILES =====================
+
+   File Type: 3dpath
+   Record Length =        38004
+   File Type: efield
+   Record Length =        14504
+   efield File, Transmitter Set/Point: 005/0001
+   3dpath File, Transmitter Set/Point: 005/0001
+
+ ============= CALCULATION PROGRESS =============
+
+     10 Percent Completed    0h  0m  0s
+
+ ============= CALCULATION PROGRESS =============
+
+   Finish combining fields and writing output
+
+ ================= DEALLOCATION =================
+
+   Deallocating 3D Path Data
+   Deallocation Successful (22)
+
+ ===================== FILES =====================
+
+  Final path.dat file size and status
+
+  Combined File Status: 1
+  Set Number:   1, File Status: 1 Size:    0.1 MB
+  Set Number:   2, File Status: 0 Size:    0.0 MB
+
+ ==================== TIMINGS ====================
+
+
+
+   Timing results for study area coupling_s1tx-s2rx
+   Timing results for study area coupling_s1tx-s2rx
+
+   Searching for First Order Diffracting Edges:   0h 0m 19s
+
+   Searching for Paths:   0h 2m 32s
+
+   Construct 3D Edges:   0h 0m 46s
+
+   Study Area Run Time:   0h 3m 40s
+
+ ============= CALCULATION PROGRESS =============
+
+
+
+  Finished
+
+Closing file unit:  32
+
+   Deallocating Study Area Data
+   Deallocation Successful (23)

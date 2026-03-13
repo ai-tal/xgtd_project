@@ -1,0 +1,30 @@
+cd  
+E:\Data\IAC10\(ERM_25)\EM2
+dir /AD  
+ Volume in drive E is New Volume
+ Volume Serial Number is 72D6-52F0
+
+ Directory of E:\Data\IAC10\(ERM_25)\EM2
+
+03/04/2026  11:22 PM    <DIR>          .
+03/04/2026  11:22 PM    <DIR>          ..
+03/04/2026  11:19 PM    <DIR>          Coupling_S1Tx-S2Rx
+03/04/2026  03:21 PM    <DIR>          S1_Dir_SA
+               0 File(s)              0 bytes
+               4 Dir(s)  21,465,419,776 bytes free
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.diag"  
+mkdir "E:\Data\IAC10\(ERM_25)\EM2\coupling_s1tx-s2rx"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.txpts.001.tmp"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.txpts.002.tmp"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.txpts.003.tmp"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.txpts.004.tmp"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.txpts.005.tmp"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.txpts.006.tmp"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.txpts.007.tmp"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.txpts.008.tmp"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.txpts.009.tmp"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM.rxpts.001.tmp"  
+del "E:\Data\IAC10\(ERM_25)\EM2\coupling_s1tx-s2rx\EM.path.r018.dat"  
+del "E:\Data\IAC10\(ERM_25)\EM2\EM*.tmp"  
+copy "E:\Data\IAC10\(ERM_25)\EM2\EM.diag" "E:\Data\IAC10\(ERM_25)\EM2\coupling_s1tx-s2rx\EM.diag"  
+        1 file(s) copied.
